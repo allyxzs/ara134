@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="460" viewBox="0 0 860 460" role="img" aria-label="Perguntas por nível de Bloom">
+<rect width="860" height="460" fill="#17121f"/>
+<text x="48" y="56" font-family="sans-serif" font-size="27" font-weight="bold" fill="#f3efff">Perguntas Poderosas — a escada de Bloom</text>
+<text x="48" y="86" font-family="sans-serif" font-size="16" fill="#b3a8cc">ARA 134 · demo: 12 perguntas sobre fotossíntese</text>
+<text x="48" y="144" font-family="sans-serif" font-size="16" fill="#e9e2ff">Lembrar</text>
+<rect x="180" y="122" width="430" height="28" rx="14" fill="#2a2138"/>
+<rect x="180" y="122" width="430" height="28" rx="14" fill="#8b7cf6"/>
+<text x="626" y="143" font-family="sans-serif" font-size="17" font-weight="bold" fill="#f3efff">2</text>
+<text x="660" y="143" font-family="sans-serif" font-size="13" fill="#8f83ad">recuperar fatos, termos e definições</text>
+<text x="48" y="194" font-family="sans-serif" font-size="16" fill="#e9e2ff">Entender</text>
+<rect x="180" y="172" width="430" height="28" rx="14" fill="#2a2138"/>
+<rect x="180" y="172" width="430" height="28" rx="14" fill="#a78bfa"/>
+<text x="626" y="193" font-family="sans-serif" font-size="17" font-weight="bold" fill="#f3efff">2</text>
+<text x="660" y="193" font-family="sans-serif" font-size="13" fill="#8f83ad">explicar com as próprias palavras</text>
+<text x="48" y="244" font-family="sans-serif" font-size="16" fill="#e9e2ff">Aplicar</text>
+<rect x="180" y="222" width="430" height="28" rx="14" fill="#2a2138"/>
+<rect x="180" y="222" width="430" height="28" rx="14" fill="#c084fc"/>
+<text x="626" y="243" font-family="sans-serif" font-size="17" font-weight="bold" fill="#f3efff">2</text>
+<text x="660" y="243" font-family="sans-serif" font-size="13" fill="#8f83ad">usar em situação nova e concreta</text>
+<text x="48" y="294" font-family="sans-serif" font-size="16" fill="#e9e2ff">Analisar</text>
+<rect x="180" y="272" width="430" height="28" rx="14" fill="#2a2138"/>
+<rect x="180" y="272" width="430" height="28" rx="14" fill="#e879f9"/>
+<text x="626" y="293" font-family="sans-serif" font-size="17" font-weight="bold" fill="#f3efff">2</text>
+<text x="660" y="293" font-family="sans-serif" font-size="13" fill="#8f83ad">separar partes, causas e relações</text>
+<text x="48" y="344" font-family="sans-serif" font-size="16" fill="#e9e2ff">Avaliar</text>
+<rect x="180" y="322" width="430" height="28" rx="14" fill="#2a2138"/>
+<rect x="180" y="322" width="430" height="28" rx="14" fill="#f472b6"/>
+<text x="626" y="343" font-family="sans-serif" font-size="17" font-weight="bold" fill="#f3efff">2</text>
+<text x="660" y="343" font-family="sans-serif" font-size="13" fill="#8f83ad">julgar com critérios e evidências</text>
+<text x="48" y="394" font-family="sans-serif" font-size="16" fill="#e9e2ff">Criar</text>
+<rect x="180" y="372" width="430" height="28" rx="14" fill="#2a2138"/>
+<rect x="180" y="372" width="430" height="28" rx="14" fill="#fbbf24"/>
+<text x="626" y="393" font-family="sans-serif" font-size="17" font-weight="bold" fill="#f3efff">2</text>
+<text x="660" y="393" font-family="sans-serif" font-size="13" fill="#8f83ad">combinar ideias e produzir algo novo</text>
+<text x="48" y="438" font-family="sans-serif" font-size="13" fill="#8f83ad">Gerado localmente pelo comando grafico · nenhum dado sai da máquina</text>
+</svg>
